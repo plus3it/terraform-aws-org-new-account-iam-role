@@ -1,4 +1,4 @@
-FROM plus3it/tardigrade-ci:0.34.0
+FROM plus3it/tardigrade-ci:0.35.0
 
 COPY ./lambda/src/requirements.txt /app/requirements.txt
 COPY ./requirements/requirements_dev.txt /app/requirements_dev.txt
